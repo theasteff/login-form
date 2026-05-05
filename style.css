@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0; 
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+.login {
+    background: white;
+    padding: 20px;
+    width: 300px;
+}
+.form {
+    margin-bottom: 15px;
+}
+input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #777;
+    box-sizing: border-box; 
+}
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50; 
+    color: white;
+    border: none;
+    font-size: 16px;
+}
+button:hover {
+    background-color: #45a049;
+}
+#outputMessage {
+    margin-top: 15px;
+    text-align: center;
+}
